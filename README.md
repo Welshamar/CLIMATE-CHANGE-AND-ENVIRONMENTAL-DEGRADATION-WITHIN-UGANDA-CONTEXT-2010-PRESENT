@@ -1,0 +1,2 @@
+# CLIMATE-CHANGE-AND-ENVIRONMENTAL-DEGRADATION-WITHIN-UGANDA-CONTEXT-2010-PRESENT
+Uganda’s natural environment has long been the foundation of its people’s livelihoods, culture, and identity. Yet over the past decade, the country has faced intensifying threats from climate change and environmental degradation threats that are no longer distant or abstract, but immediate and deeply personal to millions of Ugandans.
